@@ -1,0 +1,4 @@
+Adicione aqui imagens futuras do projeto, como:
+- execução do script
+- confirmação no regedit
+- teste do utilitário MSG
